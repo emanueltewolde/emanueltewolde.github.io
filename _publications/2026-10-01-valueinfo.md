@@ -5,7 +5,7 @@ collection: publications
 publication_type: conference
 # permalink: /publication/2023-08-19-The-Computational-Complexity-of-Single-Player-Imperfect-Recall-Games
 # permalink: '/files/paper11.pdf' #../files/paper11.pdf #../files/preservinggametrafos.pdf #/files/paper1.pdf 
-# filelink: '/files/LLMsMoralSocialDilemmas.pdf' 
+filelink: '/files/valueinfo.pdf' 
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2026-10-01
 representative: false
@@ -16,7 +16,7 @@ award: '<i class="fas fa-award" style="color: purple;"></i> <b style="color: pur
 # distinction: '<b>Oral</b> (Top 4.6%)'
 # award: '<i class="fas fa-award"></i> <b> Best Poster Award </b> (Competing with 674 posters)'
 # paperurl: 'https://openreview.net/forum?id=n1izYgtc0h#discussion'
-# arxivurl:  'https://arxiv.org/abs/2505.19212'
+arxivurl:  'https://arxiv.org/abs/2505.19212'
 #slidesurl: 'https://arxiv.org/abs/2111.00076'
 # videourl: 'https://youtu.be/X7eEPIJ3dV8'
 #citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
